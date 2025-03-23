@@ -24,10 +24,9 @@ She sighs, “This is getting ridiculous.”
 ### Evening
 After dinner, Sofia tries to organize her books again but quickly gets overwhelmed. Should she group them by genre? Alphabetize by author? It’s hard to even know whe
 
+---
 
-
-
-### Business Requirements
+# Business Requirements
 We create software to help Sofia keep track of the books she owns and would like to buy.
 
 ### Use Cases
