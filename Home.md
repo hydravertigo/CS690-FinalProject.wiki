@@ -31,7 +31,8 @@ We create software to help Sofia keep track of the books she owns and would like
 
 ### Use Cases
 
-* UC1: Collect Book Data
+* UC1: Input Book Data
+  * Book data will be persistently saved
 
 * UC2: Display Book Data
 
