@@ -54,7 +54,17 @@ We create software to help Sofia keep track of the books she owns and would like
   * FR6: Sofia will be able to edit the book data
 
 * UC5: Report Book Data
-  * FR7: A report can be created showing the books Sofia owns, wants to buy, and wants to sell.
+  * FR7: A printable report can be created showing the books Sofia owns, wants to buy, and wants to sell.
 
 * UC6: Interface must facilitate use
   * NFR1: Sofia wants to avoid something that "sounds like work."  Therefore the user interface for this software must be easy and fun to use so as to encourage her to use it.
+
+# Constraints
+
+## Tech Stack
+
+* This software will be written in C#
+* This software will be text based
+
+
+
