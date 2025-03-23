@@ -2,7 +2,7 @@ Welcome to the CS690-FinalProject wiki!
 
 # Assigned Scenario
 
-##A Day in the Life of Sofia
+## A Day in the Life of Sofia
 
 ### Morning
 Sofia sips her coffee while staring at her overcrowded bookshelf. Books are stacked horizontally, vertically, and even piled on the floor. She loves collecting books but often feels overwhelmed trying to keep track of what she owns, what she’s read, and what’s still on her to-read list.
