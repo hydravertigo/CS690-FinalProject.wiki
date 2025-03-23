@@ -32,13 +32,27 @@ We create software to help Sofia keep track of the books she owns and would like
 ### Use Cases
 
 * UC1: Input Book Data
-  * Book data will be persistently saved
+  * FR1: Sofia will enter data about a book
+  * FR2: Book data will consist of:
+    * Title : string
+    * Author: string
+    * Genre: string
+    * Rating: Integer between 1 and 5
+    * State: One of the following categories
+      * Wants
+      * Bought
+      * Sold
+  * FR3: Book data will be persistently saved
 
 * UC2: Display Book Data
+  * FR4: Book data will be viewable on the system in a convenient manner
 
 * UC3: Search Book Data
+  * FR5: Books will be searchable by Title,Author,Genre,Rating or State
 
 * UC4: Edit Book Data
+  * FR6: Book data will be easy to edit
 
 * UC5: Report Book Data
+  * FR7: A report can be created showing the books Sofia owns, wants to buy, and wants to sell.
 
