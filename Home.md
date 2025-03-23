@@ -64,7 +64,7 @@ We create software to help Sofia keep track of the books she owns and would like
 ## Tech Stack
 
 * This software will be written in C#
-* This software will be text based
+* This software will be text based, not a web application.
 
 
 
