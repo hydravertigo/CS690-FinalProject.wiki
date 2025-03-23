@@ -51,7 +51,8 @@ We create software to help Sofia keep track of the books she owns and would like
   * FR5: Books will be searchable by Title,Author,Genre,Rating or State
 
 * UC4: Edit Book Data
-  * FR6: Book data will be easy to edit
+  * FR6: Sofia will be able to edit the book data
+  * NFR1: Book data must be easy to edit
 
 * UC5: Report Book Data
   * FR7: A report can be created showing the books Sofia owns, wants to buy, and wants to sell.
