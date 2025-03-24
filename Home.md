@@ -49,7 +49,7 @@ We create software to help Sofia keep track of the books she owns and would like
   * [FR7: A printable report can be created](https://github.com/hydravertigo/CS690-FinalProject/issues/7)
 
 * UC6: Interface must facilitate use
-  * NFR1: Sofia wants to avoid something that "sounds like work."  Therefore the user interface for this software must be easy and fun to use so as to encourage her to use it.
+  * [NFR1: Avoiding things that "sounds like work."](https://github.com/hydravertigo/CS690-FinalProject/issues/8)
 
 # Constraints
 
