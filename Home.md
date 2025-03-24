@@ -32,17 +32,9 @@ We create software to help Sofia keep track of the books she owns and would like
 ### Use Cases
 
 * UC1: Input Book Data
-  * FR1: Sofia will enter data about a book
-  * FR2: Book data will consist of:
-    * Title : string
-    * Author: string
-    * Genre: string
-    * Rating: Integer between 1 and 5
-    * State: One of the following categories
-      * Wants
-      * Bought
-      * Sold
-  * FR3: Book data will be persistently saved
+  * [FR1: Sofia will enter data about a book](https://github.com/hydravertigo/CS690-FinalProject/issues/1)
+  * [FR2: Book data will have a specific structure](https://github.com/hydravertigo/CS690-FinalProject/issues/2)
+  * [FR3: Book data will be persistently saved](https://github.com/hydravertigo/CS690-FinalProject/issues/3)
 
 * UC2: Display Book Data
   * FR4: Book data will be viewable on the system in a convenient manner
