@@ -37,16 +37,16 @@ We create software to help Sofia keep track of the books she owns and would like
   * [FR3: Book data will be persistently saved](https://github.com/hydravertigo/CS690-FinalProject/issues/3)
 
 * UC2: Display Book Data
-  * FR4: Book data will be viewable on the system in a convenient manner
+  * [FR4: Book data will be viewable on the system in a convenient manner](https://github.com/hydravertigo/CS690-FinalProject/issues/4)
 
 * UC3: Search Book Data
-  * FR5: Books will be searchable by Title,Author,Genre,Rating or State
+  * [FR5: Books will be searchable by Title,Author,Genre,Rating or State](https://github.com/hydravertigo/CS690-FinalProject/issues/5)
 
 * UC4: Edit Book Data
-  * FR6: Sofia will be able to edit the book data
+  * [FR6: Sofia will be able to edit the book data](https://github.com/hydravertigo/CS690-FinalProject/issues/6)
 
 * UC5: Report Book Data
-  * FR7: A printable report can be created showing the books Sofia owns, wants to buy, and wants to sell.
+  * [FR7: A printable report can be created](https://github.com/hydravertigo/CS690-FinalProject/issues/7)
 
 * UC6: Interface must facilitate use
   * NFR1: Sofia wants to avoid something that "sounds like work."  Therefore the user interface for this software must be easy and fun to use so as to encourage her to use it.
