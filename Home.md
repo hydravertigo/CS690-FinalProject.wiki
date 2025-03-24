@@ -27,7 +27,7 @@ After dinner, Sofia tries to organize her books again but quickly gets overwhelm
 ---
 
 # Business Requirements
-We create software to help Sofia keep track of the books she owns and would like to buy.
+We create software to help Sofia keep track of the books she owns, wants to buy, wants to sell, and has sold.  This software will allow Sofia to give each book a rank based on how much she enjoyed reading it.
 
 ### Use Cases
 
