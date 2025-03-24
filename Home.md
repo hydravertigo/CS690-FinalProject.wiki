@@ -40,7 +40,7 @@ We create software to help Sofia keep track of the books she owns and would like
   * [FR4: Book data will be viewable on the system in a convenient manner](https://github.com/hydravertigo/CS690-FinalProject/issues/4)
 
 * UC3: Search Book Data
-  * [FR5: Books will be searchable by Title,Author,Genre,Rating or State](https://github.com/hydravertigo/CS690-FinalProject/issues/5)
+  * [FR5: Books will be searchable](https://github.com/hydravertigo/CS690-FinalProject/issues/5)
 
 * UC4: Edit Book Data
   * [FR6: Sofia will be able to edit the book data](https://github.com/hydravertigo/CS690-FinalProject/issues/6)
