@@ -22,7 +22,7 @@ Sofia stops by a bookstore on her way home. Browsing the shelves, she picks up a
 She sighs, “This is getting ridiculous.”
  
 ### Evening
-After dinner, Sofia tries to organize her books again but quickly gets overwhelmed. Should she group them by genre? Alphabetize by author? It’s hard to even know whe
+After dinner, Sofia tries to organize her books again but quickly gets overwhelmed. Should she group them by genre? Alphabetize by author? It’s hard to even know where to start. Frustrated, she decides to shelve the problem—literally—and go watch TV instead.
 
 ---
 
