@@ -9,3 +9,9 @@
 # UC3: Search For Books
 
 ![uc3_search_books](https://github.com/user-attachments/assets/cb876041-f260-4cfe-8309-79d10208cd8e)
+
+# UC4: Edit Book Data
+
+![uc4_edit_book_data](https://github.com/user-attachments/assets/b0edc3fc-09b6-4d81-8b28-9eae38c565a6)
+
+
