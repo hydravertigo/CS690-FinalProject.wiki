@@ -2,6 +2,21 @@ This program is going to feature a text based menu-driven UI.  This design will 
 
 I realize it looks like each sub-menu looks much the same.  This is not a mistake.  Whether Sofia is adding a book, searching for a book, editing a book, or printing a report of her books, these fields and categories are used.
 
+The menus are in tiers.  To get to a sub-menu, Sofia goes through one of the higher tier menus:
+
+```
+Main Menu
+   Add Book
+   Search Book
+   Report Books
+
+Search Books
+   Edit Book
+   Delete Book
+```
+
+
+
 ```
 **Main Menu**
    [A]dd Book
