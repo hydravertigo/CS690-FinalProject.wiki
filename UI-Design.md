@@ -44,8 +44,8 @@ Add Book
       Selling
       Sold
    ==========================
-   [S]ave Book
-   [D]iscard Book
+   [S]ave Book and return to main menu
+   [D]iscard Changes and return to main menu
 
 Search Book
    Field: Title
