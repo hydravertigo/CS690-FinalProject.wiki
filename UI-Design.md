@@ -27,6 +27,7 @@ Search Books
    [A]dd Book
    [S]earch Book
    [R]eport Books
+   [Q]uit
 
 **First Tier**
 Add Book
