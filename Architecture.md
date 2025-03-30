@@ -4,4 +4,4 @@
 
 # Model View Controller
 
-![model_view_controller](https://github.com/user-attachments/assets/b70ae2fb-b334-440f-b1d0-805204f4acac)
+![model_view_controller](https://github.com/user-attachments/assets/605cabcc-9691-451f-8922-541304858317)
