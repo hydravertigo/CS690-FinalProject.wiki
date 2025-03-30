@@ -6,7 +6,9 @@ I realize that some of these sub-menus look much the same.  This is not a mistak
 
 # Menu Tiers
 
-The menus are in tiers.  To get to a sub-menu, Sofia goes through one of the higher tier menus:
+The menus are in tiers.  To get to a sub-menu, Sofia goes through one of the higher menus.
+
+For example, to edit a book, Sofia will first search for the book and then choose the edit option.  Likewise for deleting a book.
 
 ```
 Main Menu
