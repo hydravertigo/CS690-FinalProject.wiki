@@ -57,7 +57,7 @@ We create software to help Sofia keep track of the books she owns, wants to buy,
 
 * This software will be written in C#
 * This software will be text based, not a web application
-* This software will not be able to connect to a database back-end, but must be self-contained.
+* This software will not be able to connect to a database server.  It must be self-contained
 
 
 
