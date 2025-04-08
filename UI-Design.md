@@ -154,5 +154,169 @@ This option simply returns a count of how many books are in the database then re
 ```
 There are 5 books in the database
 ```
+# Report Books
 
+This option opens up a sub-menu which allows the user to select the type of report to be generated
 
+```
+Please select option:
+
+> All Books
+  Author
+  Genre
+  Rating
+  Location
+  State
+```
+## All Books
+
+This option prints all of the books in the database and is equivalent to the `List All Books` option in the main menu.  After printing the full list of books the, program will return to the main menu
+
+```
+
+┌─────────────────────┬────────────────────────┬───────────┬────────┬─────────┬──────────┐
+│ Title               │ Author                 │ Genre     │ Rating │ State   │ Location │
+├─────────────────────┼────────────────────────┼───────────┼────────┼─────────┼──────────┤
+│ Alice in Wonderland │ Lewis Carrol           │ Fantasy   │ 5      │ Owns    │ Shelf    │
+│ Treasure Island     │ Robert Lewis Stevenson │ Adventure │ 5      │ Owns    │ Shelf    │
+│ Dracula             │ Bram Stoker            │ Horror    │ 5      │ Selling │ Shelf    │
+│ Moby Dick           │ Herman Melville        │ Drama     │ 1      │ Owns    │ Shelf    │
+│ Oliver Twist        │ David Letterman        │ Drama     │ 4      │ Wants   │ Store    │
+└─────────────────────┴────────────────────────┴───────────┴────────┴─────────┴──────────┘
+```
+
+## Author
+
+This option allows the user to generate a list of all books by a particular author:
+
+### For an author in the database:
+```
+Please enter a search value: Lewis Carrol
+┌─────────────────────┬──────────────┬─────────┬────────┬───────┬──────────┐
+│ Title               │ Author       │ Genre   │ Rating │ State │ Location │
+├─────────────────────┼──────────────┼─────────┼────────┼───────┼──────────┤
+│ Alice in Wonderland │ Lewis Carrol │ Fantasy │ 5      │ Owns  │ Shelf    │
+└─────────────────────┴──────────────┴─────────┴────────┴───────┴──────────┘
+```
+### For an author not in the database
+```
+Please enter a search value: Bob Dylan
+┌────────────────────────────┐
+│ This report has no entries │
+└────────────────────────────┘
+```
+
+## Genre
+
+This option allows the user to print all of the books in a particular genre
+
+### When the genre is in the database
+
+```
+Please enter a search value: Drama
+┌──────────────┬─────────────────┬───────┬────────┬───────┬──────────┐
+│ Title        │ Author          │ Genre │ Rating │ State │ Location │
+├──────────────┼─────────────────┼───────┼────────┼───────┼──────────┤
+│ Moby Dick    │ Herman Melville │ Drama │ 1      │ Owns  │ Shelf    │
+│ Oliver Twist │ David Letterman │ Drama │ 4      │ Wants │ Store    │
+└──────────────┴─────────────────┴───────┴────────┴───────┴──────────┘
+```
+
+### When the genre is not in the database
+
+```
+Please enter a search value: Non-Fiction
+┌────────────────────────────┐
+│ This report has no entries │
+└────────────────────────────┘
+```
+
+## Rating
+
+This option allows the user to select books with a particular rating (1-5):
+
+### When the rating exists in the database
+
+```
+Please enter a search value: 5
+┌─────────────────────┬────────────────────────┬───────────┬────────┬─────────┬──────────┐
+│ Title               │ Author                 │ Genre     │ Rating │ State   │ Location │
+├─────────────────────┼────────────────────────┼───────────┼────────┼─────────┼──────────┤
+│ Alice in Wonderland │ Lewis Carrol           │ Fantasy   │ 5      │ Owns    │ Shelf    │
+│ Treasure Island     │ Robert Lewis Stevenson │ Adventure │ 5      │ Owns    │ Shelf    │
+│ Dracula             │ Bram Stoker            │ Horror    │ 5      │ Selling │ Shelf    │
+└─────────────────────┴────────────────────────┴───────────┴────────┴─────────┴──────────┘
+```
+
+### When the rating does not exist in the database:
+```
+Please enter a search value: 2
+┌────────────────────────────┐
+│ This report has no entries │
+└────────────────────────────┘
+```
+
+## Location
+
+This option lets the user search for books in a free-form location:
+
+### When the location is in the database
+```
+Please enter a search value: Shelf
+┌─────────────────────┬────────────────────────┬───────────┬────────┬─────────┬──────────┐
+│ Title               │ Author                 │ Genre     │ Rating │ State   │ Location │
+├─────────────────────┼────────────────────────┼───────────┼────────┼─────────┼──────────┤
+│ Alice in Wonderland │ Lewis Carrol           │ Fantasy   │ 5      │ Owns    │ Shelf    │
+│ Treasure Island     │ Robert Lewis Stevenson │ Adventure │ 5      │ Owns    │ Shelf    │
+│ Dracula             │ Bram Stoker            │ Horror    │ 5      │ Selling │ Shelf    │
+│ Moby Dick           │ Herman Melville        │ Drama     │ 1      │ Owns    │ Shelf    │
+└─────────────────────┴────────────────────────┴───────────┴────────┴─────────┴──────────┘
+```
+
+### When the location is not in the database
+
+```
+Please enter a search value: Bookcase
+┌────────────────────────────┐
+│ This report has no entries │
+└────────────────────────────┘
+```
+
+## State
+
+This option presents a menu with the four possible book states, then presents a report of all the books in that state
+
+### Example of a state with books present
+
+```
+
+> Owns
+  Wants
+  Selling
+  Sold
+
+┌─────────────────────┬────────────────────────┬───────────┬────────┬───────┬──────────┐
+│ Title               │ Author                 │ Genre     │ Rating │ State │ Location │
+├─────────────────────┼────────────────────────┼───────────┼────────┼───────┼──────────┤
+│ Alice in Wonderland │ Lewis Carrol           │ Fantasy   │ 5      │ Owns  │ Shelf    │
+│ Treasure Island     │ Robert Lewis Stevenson │ Adventure │ 5      │ Owns  │ Shelf    │
+│ Moby Dick           │ Herman Melville        │ Drama     │ 1      │ Owns  │ Shelf    │
+└─────────────────────┴────────────────────────┴───────────┴────────┴───────┴──────────┘
+```
+
+### Example of a state that has no books
+
+```
+  Owns
+  Wants
+  Selling
+> Sold
+
+┌────────────────────────────┐
+│ This report has no entries │
+└────────────────────────────┘
+```
+
+# Exit Program
+
+This option exits the program.
