@@ -80,3 +80,35 @@ Title: Dracula
 │ Dracula │ Bram Stoker │ Horror │ 5      │ Selling │ Shelf    │
 └─────────┴─────────────┴────────┴────────┴─────────┴──────────┘
 ```
+# Update Book
+
+The update book option asks the user to enter a title. If that title is found, then the current info for that book is presented to the user.  Then the user is given the opportunity to edit each field within the book's record, with the exception of the title.  For each field, if the user simply presses enter, then the existing information is used.  If the user enters new information at the prompt, then the field is updated with that information.  After all info has been entered, the database is updated and the new book information is presented to the user.  Then the program returns to the main menu.
+
+```
+Title: Oliver Twist
+┌──────────────┬─────────────────┬───────┬────────┬───────┬──────────┐
+│ Title        │ Author          │ Genre │ Rating │ State │ Location │
+├──────────────┼─────────────────┼───────┼────────┼───────┼──────────┤
+│ Oliver Twist │ Charles Dickens │ Drama │ 4      │ Wants │ Store    │
+└──────────────┴─────────────────┴───────┴────────┴───────┴──────────┘
+Title : Oliver Twist
+Enter Update Information, press enter to keep current value:
+Author : (Charles Dickens) : David Letterman
+Genre : (Drama) :
+Rating : (4) :
+State : (Wants) :
+Please select option:
+
+> Keep Current State
+  Owns
+  Wants
+  Selling
+  Sold
+
+Location : (Store) :
+┌──────────────┬─────────────────┬───────┬────────┬───────┬──────────┐
+│ Title        │ Author          │ Genre │ Rating │ State │ Location │
+├──────────────┼─────────────────┼───────┼────────┼───────┼──────────┤
+│ Oliver Twist │ David Letterman │ Drama │ 4      │ Wants │ Store    │
+└──────────────┴─────────────────┴───────┴────────┴───────┴──────────┘
+```
