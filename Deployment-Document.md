@@ -12,3 +12,7 @@ This document is for a semi-technical person to run and maintain this applicatio
 * Run the following command in a terminal
   * `dotnet FinalProject.dll`
 
+### User Documentation
+
+See the [UI Design](https://github.com/hydravertigo/CS690-FinalProject/wiki/UI-Design) entry for a walk through of how to use this application
+
