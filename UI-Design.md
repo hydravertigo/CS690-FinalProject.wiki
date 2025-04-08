@@ -37,6 +37,29 @@ This option will list all of the books in the database then return to the main m
 
 There are 5 books in the database
 ```
+# Add Book
+
+This option allows the user to enter the information about a new book.  Most of the fields are text.  The State field is selected from a list.  The new book information is then displayed and the program returns to the main menu
+
+```
+Title: Huckleberry Finn
+Author: Mark Twain
+Genre: Fiction
+Rating (1-5): 5
+Please Choose State Option:
+
+> Owns
+  Wants
+  Selling
+  Sold
+
+Location: Table
+┌──────────────────┬────────────┬─────────┬────────┬───────┬──────────┐
+│ Title            │ Author     │ Genre   │ Rating │ State │ Location │
+├──────────────────┼────────────┼─────────┼────────┼───────┼──────────┤
+│ Huckleberry Finn │ Mark Twain │ Fiction │ 5      │ Owns  │ Table    │
+└──────────────────┴────────────┴─────────┴────────┴───────┴──────────┘
+```
 
 # Structure
 
