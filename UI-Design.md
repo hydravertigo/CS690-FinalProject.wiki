@@ -1,24 +1,41 @@
 # Overview
 
-This program is going to feature a text based menu-driven UI.  This design will likely change as this project is elaborated, in which case I'll return to update this design.
+This program is going to feature a text based menu-driven UI.  I'm using the [Spectre.Console](https://spectreconsole.net/) library to improve the interactivity of the UI.
 
-I realize that some of these sub-menus look much the same.  This is not a mistake.  Whether Sofia is adding a book, searching for a book, editing a book, or printing a report of her books, these fields and categories are used.
+This design will likely change as this project is elaborated, in which case I'll return to update this design.
 
-# Menu Tiers
+# Main Menu
 
-The menus are in tiers.  To get to a sub-menu, Sofia goes through one of the higher menus.
-
-For example, to edit a book, Sofia will first search for the book and then choose the edit option.  Likewise for deleting a book.
+The main menu is presented as a list of options that can be selected with the up and down arrow:
 
 ```
-Main Menu
-   Add Book
-   Search Book
-   Report Books
+Please select option:
 
-Search Books
-   Edit Book
-   Delete Book
+> List All Books
+  Add Book
+  Search Book
+  Update Book
+  Remove Book
+  Count Books
+  Report Books
+  Exit Program
+```
+# List All Books
+
+This option will list all of the books in the database then return to the main menu:
+
+```
+┌─────────────────────┬────────────────────────┬───────────┬────────┬─────────┬──────────┐
+│ Title               │ Author                 │ Genre     │ Rating │ State   │ Location │
+├─────────────────────┼────────────────────────┼───────────┼────────┼─────────┼──────────┤
+│ Alice in Wonderland │ Lewis Carrol           │ Fantasy   │ 5      │ Owns    │ Shelf    │
+│ Treasure Island     │ Robert Lewis Stevenson │ Adventure │ 5      │ Owns    │ Shelf    │
+│ Oliver Twist        │ Charles Dickens        │ Drama     │ 4      │ Wants   │ Store    │
+│ Dracula             │ Bram Stoker            │ Horror    │ 5      │ Selling │ Shelf    │
+│ Moby Dick           │ Herman Melville        │ Drama     │ 1      │ Owns    │ Shelf    │
+└─────────────────────┴────────────────────────┴───────────┴────────┴─────────┴──────────┘
+
+There are 5 books in the database
 ```
 
 # Structure
