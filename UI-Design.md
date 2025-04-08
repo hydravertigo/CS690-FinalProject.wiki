@@ -60,79 +60,23 @@ Location: Table
 │ Huckleberry Finn │ Mark Twain │ Fiction │ 5      │ Owns  │ Table    │
 └──────────────────┴────────────┴─────────┴────────┴───────┴──────────┘
 ```
+# Search Book
 
-# Structure
+This option lets the user enter a book title to search for.  If the title is found, the info is displayed about it.  If the title is not found, an error message is displayed.  In both cases the program then returns to the main menu.
 
-
+## A book not in the database
 ```
-**Main Menu**
-   [A]dd Book
-   [S]earch Book
-   [R]eport Books
-   [Q]uit
-
-**First Tier**
-Add Book
-   Field: Title
-   Field: Author
-   Field: Genre
-   Field: Rating (1-5)
-   Field: Location
-   Selection Menu: Category
-      Wants
-      Owns
-      Selling
-      Sold
-   ==========================
-   [S]ave Book and return to main menu
-   [D]iscard Changes and return to main menu
-
-Search Book
-   Field: Title
-   Field: Author
-   Field: Genre
-   Field: Rating (1-5)
-   Field: Location
-   Selection Menu: Category
-      Wants
-      Owns
-      Selling
-      Sold
-   ==========================
-   [E]dit Book
-   [D]elete Book
-   [M]ain Menu
-
-Report Book
-   Field: Title
-   Field: Author
-   Field: Genre
-   Field: Rating (1-5)
-   Field: Location
-   Selection Menu: Category
-      Wants
-      Owns
-      Selling
-      Sold
-   ==========================
-   [P]rint Report
-   [M]ain Menu
-
-**Second Tier**
-Edit Book
-   Field: Title
-   Field: Author
-   Field: Genre
-   Field: Rating (1-5)
-   Field: Location
-   Selection Menu: Category
-      Wants
-      Owns
-      Selling
-      Sold
-   ==========================
-   [S]ave Book
-   [D]iscard Changes
-   [M]ain Menu
-
+Title: Vanity Fair
+┌────────────────────────────────────────────────┐
+│ The title "Vanity Fair" is not in the database │
+└────────────────────────────────────────────────┘
+```
+## A book that is in the database
+```
+Title: Dracula
+┌─────────┬─────────────┬────────┬────────┬─────────┬──────────┐
+│ Title   │ Author      │ Genre  │ Rating │ State   │ Location │
+├─────────┼─────────────┼────────┼────────┼─────────┼──────────┤
+│ Dracula │ Bram Stoker │ Horror │ 5      │ Selling │ Shelf    │
+└─────────┴─────────────┴────────┴────────┴─────────┴──────────┘
 ```
