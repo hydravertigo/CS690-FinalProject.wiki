@@ -84,6 +84,10 @@ Title: Dracula
 
 The update book option asks the user to enter a title. If that title is found, then the current info for that book is presented to the user.  Then the user is given the opportunity to edit each field within the book's record, with the exception of the title.  For each field, if the user simply presses enter, then the existing information is used.  If the user enters new information at the prompt, then the field is updated with that information.  After all info has been entered, the database is updated and the new book information is presented to the user.  Then the program returns to the main menu.
 
+If the book is not in the database then an error message is displayed and the program returns to the main menu.
+
+## A book in the database
+
 ```
 Title: Oliver Twist
 ┌──────────────┬─────────────────┬───────┬────────┬───────┬──────────┐
@@ -112,3 +116,43 @@ Location : (Store) :
 │ Oliver Twist │ David Letterman │ Drama │ 4      │ Wants │ Store    │
 └──────────────┴─────────────────┴───────┴────────┴───────┴──────────┘
 ```
+
+## A book not in the database
+```
+Title: Vanity Fair
+┌────────────────────────────────────────────────┐
+│ The title "Vanity Fair" is not in the database │
+└────────────────────────────────────────────────┘
+```
+# Remove Book
+
+The user is asked for the title of the book.  If the book is in the database, then it is removed.  If the book is not in the database, then an error message is presented.  In both cases the program then returns to the main menu
+
+## A book in the database
+
+```
+Title: Huckleberry Finn
+┌──────────────────┬────────────┬─────────┬────────┬───────┬──────────┐
+│ Title            │ Author     │ Genre   │ Rating │ State │ Location │
+├──────────────────┼────────────┼─────────┼────────┼───────┼──────────┤
+│ Huckleberry Finn │ Mark Twain │ Fiction │ 5      │ Owns  │ Table    │
+└──────────────────┴────────────┴─────────┴────────┴───────┴──────────┘
+Status: Removed
+```
+
+## A book not in the database
+```
+Title: Vanity Fair
+┌────────────────────────────────────────────────┐
+│ The title "Vanity Fair" is not in the database │
+└────────────────────────────────────────────────┘
+```
+
+# Count Books
+
+This option simply returns a count of how many books are in the database then returns to the main menu
+```
+There are 5 books in the database
+```
+
+
