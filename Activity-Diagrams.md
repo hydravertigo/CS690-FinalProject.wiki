@@ -1,6 +1,5 @@
 # UC1: Input Book Data
-
-![uc1_activity_diagram](https://github.com/user-attachments/assets/1766a14a-d32f-451d-89e9-a0cf397c4694)
+![uc1_activity_diagram](https://github.com/user-attachments/assets/9562703f-5e80-40f2-92ad-37948b0cee59)
 
 # UC2: Display Book Data
 ![uc2_display_book_info](https://github.com/user-attachments/assets/71c78289-961d-4498-afb4-0e8c4716c1b0)
