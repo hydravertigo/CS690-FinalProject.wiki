@@ -7,8 +7,7 @@
 ![uc2_display_book_info](https://github.com/user-attachments/assets/482b3a66-a70b-4a54-b31d-c223b4fbb5a0)
 
 # UC3: Search For Books
-
-![uc3_search_books](https://github.com/user-attachments/assets/cb876041-f260-4cfe-8309-79d10208cd8e)
+![uc3_search_books](https://github.com/user-attachments/assets/5d157069-edc1-48eb-b727-34249c52e037)
 
 # UC4: Edit Book Data
 ![uc4_edit_book_data](https://github.com/user-attachments/assets/01ce2af5-7c56-45d0-9e24-a98f7fc50fd6)
