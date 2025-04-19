@@ -268,6 +268,9 @@ Please enter a search value: 5
 │ Treasure Island     │ Robert Lewis Stevenson │ Adventure │ 5      │ Owns    │ Shelf    │
 │ Dracula             │ Bram Stoker            │ Horror    │ 5      │ Selling │ Shelf    │
 └─────────────────────┴────────────────────────┴───────────┴────────┴─────────┴──────────┘
+There are 3 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ### When the rating does not exist in the database:
@@ -276,6 +279,9 @@ Please enter a search value: 2
 ┌────────────────────────────┐
 │ This report has no entries │
 └────────────────────────────┘
+There are 0 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ## Location
@@ -293,6 +299,9 @@ Please enter a search value: Shelf
 │ Dracula             │ Bram Stoker            │ Horror    │ 5      │ Selling │ Shelf    │
 │ Moby Dick           │ Herman Melville        │ Drama     │ 1      │ Owns    │ Shelf    │
 └─────────────────────┴────────────────────────┴───────────┴────────┴─────────┴──────────┘
+There are 4 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ### When the location is not in the database
@@ -302,6 +311,9 @@ Please enter a search value: Bookcase
 ┌────────────────────────────┐
 │ This report has no entries │
 └────────────────────────────┘
+There are 0 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ## State
@@ -324,6 +336,9 @@ This option presents a menu with the four possible book states, then presents a 
 │ Treasure Island     │ Robert Lewis Stevenson │ Adventure │ 5      │ Owns  │ Shelf    │
 │ Moby Dick           │ Herman Melville        │ Drama     │ 1      │ Owns  │ Shelf    │
 └─────────────────────┴────────────────────────┴───────────┴────────┴───────┴──────────┘
+There are 3 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ### Example of a state that has no books
@@ -337,6 +352,9 @@ This option presents a menu with the four possible book states, then presents a 
 ┌────────────────────────────┐
 │ This report has no entries │
 └────────────────────────────┘
+There are 0 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 # Exit Program
