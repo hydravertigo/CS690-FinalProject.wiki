@@ -190,6 +190,9 @@ This option prints all of the books in the database and is equivalent to the `Li
 │ Moby Dick           │ Herman Melville        │ Drama     │ 1      │ Owns    │ Shelf    │
 │ Oliver Twist        │ David Letterman        │ Drama     │ 4      │ Wants   │ Store    │
 └─────────────────────┴────────────────────────┴───────────┴────────┴─────────┴──────────┘
+There are 5 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ## Author
@@ -204,6 +207,9 @@ Please enter a search value: Lewis Carrol
 ├─────────────────────┼──────────────┼─────────┼────────┼───────┼──────────┤
 │ Alice in Wonderland │ Lewis Carrol │ Fantasy │ 5      │ Owns  │ Shelf    │
 └─────────────────────┴──────────────┴─────────┴────────┴───────┴──────────┘
+There are 1 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 ### For an author not in the database
 ```
@@ -211,6 +217,9 @@ Please enter a search value: Bob Dylan
 ┌────────────────────────────┐
 │ This report has no entries │
 └────────────────────────────┘
+There are 0 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ## Genre
@@ -227,6 +236,9 @@ Please enter a search value: Drama
 │ Moby Dick    │ Herman Melville │ Drama │ 1      │ Owns  │ Shelf    │
 │ Oliver Twist │ David Letterman │ Drama │ 4      │ Wants │ Store    │
 └──────────────┴─────────────────┴───────┴────────┴───────┴──────────┘
+There are 2 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ### When the genre is not in the database
@@ -236,6 +248,9 @@ Please enter a search value: Non-Fiction
 ┌────────────────────────────┐
 │ This report has no entries │
 └────────────────────────────┘
+There are 0 books in this report
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 
 ## Rating
