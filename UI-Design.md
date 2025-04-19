@@ -2,8 +2,6 @@
 
 This program is going to feature a text based menu-driven UI.  I'm using the [Spectre.Console](https://spectreconsole.net/) library to improve the interactivity of the UI.
 
-This design will likely change as this project is elaborated, in which case I'll return to update this design.
-
 # Main Menu
 
 The main menu is presented as a list of options that can be selected with the up and down arrow:
