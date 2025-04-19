@@ -68,14 +68,14 @@ This option lets the user enter a book title to search for.  If the title is fou
 
 ## A book not in the database
 ```
-Title: Vanity Fair
+Search Title: Vanity Fair
 ┌────────────────────────────────────────────────┐
 │ The title "Vanity Fair" is not in the database │
 └────────────────────────────────────────────────┘
 ```
 ## A book that is in the database
 ```
-Title: Dracula
+Search Title: Dracula
 ┌─────────┬─────────────┬────────┬────────┬─────────┬──────────┐
 │ Title   │ Author      │ Genre  │ Rating │ State   │ Location │
 ├─────────┼─────────────┼────────┼────────┼─────────┼──────────┤
