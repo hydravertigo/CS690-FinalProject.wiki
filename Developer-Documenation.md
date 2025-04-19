@@ -4,16 +4,6 @@ This document is about how to replicate the development environment for this pro
 * Install .NET SDK Version 8 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in our Linux distro
 * Install Git from the official page Git [GIT](https://git-scm.com) or through packages in your Linux distro 
 
-### Libraries
-
-This application utilizes the following .net library packages:
-
-* [Microsoft.Data.Sqlite](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/?tabs=net-cli)
-* [Spectre.Console](https://spectreconsole.net/)
-* [Spectre.Console.Cli](https://spectreconsole.net/)
-
-These packages have already been added to this solution.
-
 ### Clone the repository in to your local system
 * Run the following command to clone this program to your local system
   * `git clone https://github.com/hydravertigo/CS690-FinalProject.git`
