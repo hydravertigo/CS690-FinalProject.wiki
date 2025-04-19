@@ -36,6 +36,8 @@ This option will list all of the books in the database then return to the main m
 └─────────────────────┴────────────────────────┴───────────┴────────┴─────────┴──────────┘
 
 There are 5 books in the database
+
+To print report: Copy and paste the above report into a text editor, then press CTRL-P
 ```
 # Add Book
 
