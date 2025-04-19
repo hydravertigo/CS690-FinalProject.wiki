@@ -34,3 +34,16 @@ The repository branch is protected so you cannot directly commit to the main bra
   * `dotnet publish`
   * `zip -r FinalProject.zip` to create the zip file of the executables
 * Create a new release in Github with the appropriate version number and notes
+
+### Libraries
+
+This application utilizes the following .net library packages:
+
+* [Microsoft.Data.Sqlite](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/?tabs=net-cli)
+* [Spectre.Console](https://spectreconsole.net/)
+* [Spectre.Console.Cli](https://spectreconsole.net/)
+
+These packages have already been added to this solution.  Nothing needs to be done to enable them.
+
+The links above are to documentation for these libraries.
+
