@@ -91,26 +91,31 @@ If the book is not in the database then an error message is displayed and the pr
 ## A book in the database
 
 ```
-Title: Oliver Twist
+Update Title: Oliver Twist
 ┌──────────────┬─────────────────┬───────┬────────┬───────┬──────────┐
 │ Title        │ Author          │ Genre │ Rating │ State │ Location │
 ├──────────────┼─────────────────┼───────┼────────┼───────┼──────────┤
 │ Oliver Twist │ Charles Dickens │ Drama │ 4      │ Wants │ Store    │
 └──────────────┴─────────────────┴───────┴────────┴───────┴──────────┘
-Title : Oliver Twist
+
 Enter Update Information, press enter to keep current value:
 Author : (Charles Dickens) : David Letterman
-Genre : (Drama) :
-Rating : (4) :
-State : (Wants) :
-Please select option:
 
-> Keep Current State
+Enter Update Information, press enter to keep current value:
+Genre : (Drama) :
+
+Enter Update Information, press enter to keep current value:
+Rating : (4) :
+
+Please select state:
+
+> Keep Current State : (Wants)
   Owns
   Wants
   Selling
   Sold
 
+Enter Update Information, press enter to keep current value:
 Location : (Store) :
 ┌──────────────┬─────────────────┬───────┬────────┬───────┬──────────┐
 │ Title        │ Author          │ Genre │ Rating │ State │ Location │
@@ -121,7 +126,7 @@ Location : (Store) :
 
 ## A book not in the database
 ```
-Title: Vanity Fair
+Update Title: Vanity Fair
 ┌────────────────────────────────────────────────┐
 │ The title "Vanity Fair" is not in the database │
 └────────────────────────────────────────────────┘
@@ -133,7 +138,7 @@ The user is asked for the title of the book.  If the book is in the database, th
 ## A book in the database
 
 ```
-Title: Huckleberry Finn
+Remove Title: Huckleberry Finn
 ┌──────────────────┬────────────┬─────────┬────────┬───────┬──────────┐
 │ Title            │ Author     │ Genre   │ Rating │ State │ Location │
 ├──────────────────┼────────────┼─────────┼────────┼───────┼──────────┤
@@ -144,7 +149,7 @@ Status: Removed
 
 ## A book not in the database
 ```
-Title: Vanity Fair
+Remove Title: Vanity Fair
 ┌────────────────────────────────────────────────┐
 │ The title "Vanity Fair" is not in the database │
 └────────────────────────────────────────────────┘
