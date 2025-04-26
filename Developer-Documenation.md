@@ -43,7 +43,15 @@ This application utilizes the following .net library packages:
 * [Spectre.Console](https://spectreconsole.net/)
 * [Spectre.Console.Cli](https://spectreconsole.net/)
 
-These packages have already been added to this solution.  Nothing needs to be done to enable them.
+These are included within this repo and should not need to be installed.
 
-The links above are to documentation for these libraries.
+However, if you run into issues trying to build or run this application, 
+due to a missing package you can use the following command to install 
+a package:
+
+```
+dotnet add package <PACKAGE_NAME>
+```
+
+See [Install or Update a Package](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-dotnet-cli#install-or-update-a-package) for more information
 
